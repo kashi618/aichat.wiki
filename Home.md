@@ -1,6 +1,6 @@
 Welcome to the AIChat wiki!
 
-An effective way to use this wiki is to create RAG from `https://github.com/sigoden/aichat/wiki/**` then query it.
+An effective way to use this wiki is to create RAG from `https://github.com/sigoden/aichat/wiki/**` and then query it.
 
 https://github.com/user-attachments/assets/5cd9574b-e6f2-4f15-8e53-1a4a77d76ea9
 

@@ -41,7 +41,7 @@ The range of temperature values is variable, mostly within `[0, 1)`, but some ar
 
 ## Behavior
 
-These configurations mainly control some of aichat's behavior.
+These configurations mainly control some of AIChat's behavior.
 
 ```yaml
 stream: true                     # Controls whether to use the stream-style API.
@@ -138,7 +138,7 @@ document_loaders:
 
 See [RAG-Guide](https://github.com/sigoden/aichat/wiki/RAG-Guide) for more details.
 
-## Apperence
+## Appearance
 
 These configurations mainly affect the appearance.
 

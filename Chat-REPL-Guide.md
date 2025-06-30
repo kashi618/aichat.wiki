@@ -12,7 +12,7 @@ The core of AIChat is Chat-REPL.
     * Paste multi-line text (requires terminal support for bracketed paste).
     * Type `:::` to start multi-line editing, type `:::` to finish it.
     * Use hotkey `{ctrl,shift,alt}+enter` to insert a newline directly.
-- **History Search:** Press `ctrl+r` to search the history. Use `↑↓` to to navigate through the history.
+- **History Search:** Press `ctrl+r` to search the history. Use `↑↓` to navigate through the history.
 - **Configurable Keybinding:** Emacs-style bindings and basic VI-style.
 - **[Custom REPL Prompt](https://github.com/sigoden/aichat/wiki/Custom-REPL-Prompt):** Display information about the current context in the prompt. 
 
@@ -111,7 +111,7 @@ Usage: .file <file|dir|url|%%|cmd>... [-- <text>...]
 .file config.yaml -- convert to toml
 .file screentshot.png -- design a web app based on the image
 .file https://ibb.co/a.png https://ibb.co/b.png -- what is the difference?
-.file https://github.com/sigoden/aichat/blob/main/README.md -- what is the features of AIchat?
+.file https://github.com/sigoden/aichat/blob/main/README.md -- what are the features of AIchat?
 ```
 
 > NOTE: `%%` and `cmd` are supported starting from V0.27.0.

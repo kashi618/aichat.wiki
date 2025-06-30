@@ -33,7 +33,7 @@ variables:
   - name: agent
   - name: args
     rest: true
-    default: What can your do?
+    default: What can you do?
 steps:
   - .agent {{agent}}
   - '{{args}}'

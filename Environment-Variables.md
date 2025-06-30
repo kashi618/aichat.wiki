@@ -94,7 +94,7 @@ variables:                       # env: <AGENT_NAME>_VARIABLES
 
 ## Generic Envs
 
-- `HTTPS_RPOXY`/`ALL_PROXY`: Specify a globally proxy server.
+- `HTTPS_RPOXY`/`ALL_PROXY`: Specify a global proxy server.
 - `NO_COLOR`: Disable the use of color.
 - `EDITOR`: Specify the default editor.
 - `XDG_CONFIG_HOME`: Locate the config dir.
